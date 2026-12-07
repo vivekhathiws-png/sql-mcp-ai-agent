@@ -1,0 +1,4 @@
+mcp>=1.9.0,<2.0.0
+ollama>=0.4.7
+python-dotenv>=1.0.1
+sqlglot>=26.0.0

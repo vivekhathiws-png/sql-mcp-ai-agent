@@ -1,0 +1,23 @@
+
+[
+  {
+  "id": "EVAL-01",
+  "question": "List all products in the database with their categories and prices.",
+  "check": "all_product_details"
+},
+  {
+    "id": "EVAL-02",
+    "question": "How many products are there in the database?",
+    "check": "product_count"
+  },
+  {
+    "id": "EVAL-03",
+    "question": "Show all products with their prices.",
+    "check": "all_products_and_prices"
+  },
+  {
+    "id": "EVAL-04",
+    "question": "Which products are available in the database?",
+    "check": "all_products"
+  }
+]
